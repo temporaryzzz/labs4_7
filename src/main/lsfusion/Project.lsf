@@ -1,0 +1,29 @@
+MODULE Project;
+
+REQUIRE Employee;
+
+CLASS Project 'Проект';
+
+name 'Наименование' = DATA STRING[150] (Project) IN id;
+description 'Описание' = DATA STRING (Project);
+
+
+inProject 'В проекте' = DATA BOOLEAN (Employee, Project);
+
+FORM projects 'Проекты'
+    OBJECTS p = Project
+    PROPERTIES (p) READONLY name, description
+    PROPERTIES (p) NEWSESSION NEW, EDIT, DELETE
+    LIST Project OBJECT p
+;
+FORM project 'Проект'
+    OBJECTS p = Project PANEL 
+    PROPERTIES (p) name, description
+    
+    OBJECTS e = Employee
+    PROPERTIES (e) fullName
+    PROPERTIES (e,p) inProject
+    
+    EDIT Project OBJECT p
+    
+;

@@ -1,0 +1,82 @@
+MODULE Task;
+REQUIRE Employee, Project, Utils;
+
+CLASS Status 'Статус' {
+    new 'Новая',
+    work 'В работе',
+    complete 'Решена' 
+}
+name 'Статус' (Status s) = staticCaption(s);
+
+CLASS Task 'Задача';
+
+name 'Наименование' = DATA STRING[255] (Task) IN id;
+description 'Описание' = DATA STRING (Task);
+
+project 'Проект' = DATA Project(Task);
+nameProject 'Проект' (Task t) = name(project(t));
+
+employee 'Сотрудник' = DATA Employee (Task);
+fullNameEmployee 'Имя сотрудника' (Task t) = fullName(employee(t));
+
+CONSTRAINT employee(Task t) AND NOT inProject(employee(t),project(t))
+    CHECKED BY employee[Task]
+    MESSAGE 'Сотрудник должен быть включен в проект!';
+
+status 'Статус' = DATA Status(Task);
+nameStatus 'Статус' (Task t) = name(status(t));
+
+dateStart 'Время начала' = DATA DATE (Task);
+dateEnd 'Время завершения' = DATA DATE (Task);
+
+WHEN SETCHANGED(status(Task t)) AND status(t) == Status.work DO {
+    dateStart(t) <- currentDate();
+}
+WHEN SETCHANGED(status(Task t)) AND status(t) == Status.complete DO {
+    dateEnd(t) <- currentDate();
+}
+
+CONSTRAINT SETCHANGED(dateStart(Task t)) AND dateStart(t) > currentDate()
+    MESSAGE 'Некорректная дата';
+
+
+FORM tasks 'Задачи'
+    OBJECTS p = Project
+    PROPERTIES (p) READONLY name
+    
+    OBJECTS t = Task
+    PROPERTIES (t) READONLY name, description, nameStatus, fullNameEmployee, dateStart,dateEnd
+    PROPERTIES (t) NEWSESSION NEW, EDIT, DELETE
+    FILTERS project(t) == p
+    
+    LIST Task OBJECT t
+    
+;
+
+DESIGN tasks { 
+    NEW mainPanel{
+        fill = 1;
+        horizontal = TRUE;
+        MOVE BOX (p);
+        MOVE BOX (t);
+        
+        
+    }
+    MOVE TOOLBARBOX ;
+}
+
+FORM task 'Задача'
+    OBJECTS t = Task PANEL
+    PROPERTIES (t) name, description, nameProject, nameStatus, fullNameEmployee, dateStart, dateEnd
+    EDIT Task OBJECT t
+;
+NAVIGATOR {
+    NEW FOLDER managment 'Менеджмент' WINDOW toolbar {
+        NEW FOLDER catalog 'Справочники'{
+            NEW employees;
+            NEW projects;
+            
+        }
+        NEW tasks;
+    }
+}

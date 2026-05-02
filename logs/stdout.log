@@ -1,0 +1,470 @@
+16 апр. 2026 02:38:43,070  INFO StartLogger - Server is starting...
+16 апр. 2026 02:38:43,161  INFO StartLogger - Current version: 6.1 (365)
+16 апр. 2026 02:38:43,162  INFO StartLogger - Java version: 11
+16 апр. 2026 02:38:43,163  INFO StartLogger - Class path: C:\Users\user\OpenideProjects\lab4\out\production\lab2;C:\Users\user\Desktop\stud\ls\lsfusion-idea-plugin\lib\lsfusion-6.jar
+16 апр. 2026 02:38:43,177  INFO StartLogger - JVM arguments: [-Xmx1200m, -ea, -Dlsfusion.server.lightstart=true, -Dlsfusion.server.plugin.enabled=true, -javaagent:C:\Program Files\OpenIDE\OpenIDE 2025.3\lib\idea_rt.jar=47834, -Dfile.encoding=UTF-8]
+16 апр. 2026 02:38:44,009  INFO StartLogger - Logics instance is starting...
+16 апр. 2026 02:38:44,047  INFO StartLogger - Initializing BusinessLogics
+16 апр. 2026 02:38:44,075  INFO StartLogger - Initializing localizer
+16 апр. 2026 02:38:44,075  INFO StartLogger - Creating modules
+16 апр. 2026 02:38:44,075  INFO StartLogger - Initializing string literals data
+16 апр. 2026 02:38:44,583  INFO StartLogger - Initializing dependencies
+16 апр. 2026 02:38:44,704  INFO StartLogger - Initializing modules order
+16 апр. 2026 02:38:44,705  INFO StartLogger - Initializing metacodes and classes
+16 апр. 2026 02:38:45,133  INFO StartLogger - Initializing object class
+16 апр. 2026 02:38:45,139  INFO StartLogger - Initializing tables
+16 апр. 2026 02:38:45,194  INFO StartLogger - Initializing class tables
+16 апр. 2026 02:38:45,295  INFO StartLogger - Initializing full tables with one key
+16 апр. 2026 02:38:45,296  INFO StartLogger - Initializing main logic
+16 апр. 2026 02:38:45,309  INFO StartLogger - Initializing main logic for module : #1 of 15 System (actual: 1)
+16 апр. 2026 02:38:45,827  INFO StartLogger - Initializing main logic for module : #2 of 15 Time (actual: 2)
+16 апр. 2026 02:38:45,827  INFO StartLogger - Initializing main logic for module : #3 of 15 Employee (actual: 11)
+16 апр. 2026 02:38:45,873  INFO StartLogger - Initializing main logic for module : #4 of 15 Project (actual: 12)
+16 апр. 2026 02:38:46,214  INFO StartLogger - Initializing main logic for module : #5 of 15 Utils (actual: 3)
+16 апр. 2026 02:38:46,402  INFO StartLogger - Initializing main logic for module : #6 of 15 Authentication (actual: 4)
+16 апр. 2026 02:38:46,402  INFO StartLogger - Initializing main logic for module : #7 of 15 Task (actual: 13)
+16 апр. 2026 02:38:46,461  INFO StartLogger - Initializing main logic for module : #8 of 15 TimeEntry (actual: 14)
+16 апр. 2026 02:38:46,546  INFO StartLogger - Initializing main logic for module : #9 of 15 Main (actual: 15)
+16 апр. 2026 02:38:46,705  INFO StartLogger - Initializing main logic for module : #10 of 15 Reflection (actual: 5)
+16 апр. 2026 02:38:46,854  INFO StartLogger - Initializing main logic for module : #11 of 15 SystemEvents (actual: 6)
+16 апр. 2026 02:38:47,078  INFO StartLogger - Initializing main logic for module : #12 of 15 Email (actual: 7)
+16 апр. 2026 02:38:47,165  INFO StartLogger - Initializing main logic for module : #13 of 15 Security (actual: 8)
+16 апр. 2026 02:38:47,314  INFO StartLogger - Initializing main logic for module : #14 of 15 Service (actual: 9)
+16 апр. 2026 02:38:47,510  INFO StartLogger - Initializing main logic for module : #15 of 15 Scheduler (actual: 10)
+16 апр. 2026 02:38:47,580  INFO StartLogger - Finalizing groups
+16 апр. 2026 02:38:47,580  INFO StartLogger - Checking for duplicate elements
+16 апр. 2026 02:38:47,580  INFO StartLogger - Finalizing classes
+16 апр. 2026 02:38:47,594  INFO StartLogger - Filling implicit cases
+16 апр. 2026 02:38:47,594  INFO StartLogger - Initializing class dialog forms
+16 апр. 2026 02:38:47,595  INFO StartLogger - Finalizing abstract actions
+16 апр. 2026 02:38:47,595  INFO StartLogger - Initializing abstract properties
+16 апр. 2026 02:38:47,650  INFO StartLogger - Checking abstract
+16 апр. 2026 02:38:47,650  INFO StartLogger - Initializing fields for data and materialized properties
+16 апр. 2026 02:38:47,650  INFO StartLogger - Initializing class aggr props
+16 апр. 2026 02:38:47,651  INFO StartLogger - Looking for recursions in abstract actions
+16 апр. 2026 02:38:47,686  INFO StartLogger - Setting up property policy
+16 апр. 2026 02:38:47,687  INFO StartLogger - Setting up drill-down
+16 апр. 2026 02:38:47,688  INFO StartLogger - Finalizing navigator elements
+16 апр. 2026 02:38:47,702  INFO StartLogger - Initializing indices
+16 апр. 2026 02:38:47,702  INFO StartLogger - Finalizing tables
+16 апр. 2026 02:38:47,715  INFO StartLogger - Initializing reflection events
+16 апр. 2026 02:38:47,778  INFO StartLogger - Setting up action policy
+16 апр. 2026 02:38:49,140  INFO StartLogger - Setting user logging for properties
+16 апр. 2026 02:38:49,164  INFO StartLogger - Setting user materialized for properties
+16 апр. 2026 02:38:49,167  INFO StartLogger - Setting user not null constraints for properties
+16 апр. 2026 02:38:49,174  INFO StartLogger - Disabling input list
+16 апр. 2026 02:38:49,181  INFO StartLogger - Setting user select for properties
+16 апр. 2026 02:38:49,191  INFO StartLogger - Setting up loggables
+16 апр. 2026 02:38:49,191  INFO StartLogger - Finalizing forms
+16 апр. 2026 02:38:49,191  INFO StartLogger - Initializing class data indexes
+16 апр. 2026 02:38:49,210  INFO StartLogger - Finalizing properties
+16 апр. 2026 02:38:49,222  INFO StartLogger - Synchronizing DB
+16 апр. 2026 02:38:49,287  INFO StartLogger - Checking indexes
+16 апр. 2026 02:38:49,296  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+16 апр. 2026 02:38:49,368  INFO StartLogger - Creating tables
+16 апр. 2026 02:38:49,378  INFO StartLogger - Updating stats
+16 апр. 2026 02:38:49,425  INFO StartLogger - Adding indexes
+16 апр. 2026 02:38:49,425  INFO StartLogger - Packing tables
+16 апр. 2026 02:38:49,425  INFO StartLogger - Filling static objects ids
+16 апр. 2026 02:38:49,689  INFO StartLogger - Prereading form property events
+16 апр. 2026 02:38:50,061  INFO StartLogger - Initializing lazy properties
+16 апр. 2026 02:38:50,088  INFO StartLogger - Reading global events / materialized properties links
+16 апр. 2026 02:38:50,088  INFO StartLogger - Looking for recursions in abstract properties
+16 апр. 2026 02:38:50,916  INFO StartLogger - Building global events / materialized properties list
+16 апр. 2026 02:38:50,941  INFO StartLogger - Reading local events links
+16 апр. 2026 02:38:50,955  INFO StartLogger - Building local events list
+16 апр. 2026 02:38:50,976  INFO StartLogger - Writing static objects changes
+16 апр. 2026 02:38:51,451  INFO StartLogger - Migrating reflection properties and actions
+16 апр. 2026 02:38:51,486  INFO StartLogger - Recalculating materializations
+16 апр. 2026 02:38:51,651  INFO StartLogger - Initializing security manager
+16 апр. 2026 02:38:51,651  INFO StartLogger - Starting security manager
+16 апр. 2026 02:38:51,725  INFO StartLogger - Starting RMI manager
+16 апр. 2026 02:38:51,744  INFO StartLogger - Initializing actions' debugger
+16 апр. 2026 02:38:51,744  INFO StartLogger - Synchronizing icons
+16 апр. 2026 02:38:51,745  INFO StartLogger - Executing onInit action started
+16 апр. 2026 02:38:51,745  INFO StartLogger - Prereading auto icons
+16 апр. 2026 02:38:51,808  INFO StartLogger - Prereading auto icons finished, 0ms
+16 апр. 2026 02:38:51,994  INFO StartLogger - Executing onInit action finished, 249ms
+16 апр. 2026 02:38:51,995  INFO StartLogger - Executing onStarted action started
+16 апр. 2026 02:38:51,995  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+16 апр. 2026 02:38:52,032  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 37ms
+16 апр. 2026 02:38:55,556  INFO SystemLogger - Setting hostname: null
+16 апр. 2026 02:38:55,604  INFO StartLogger - Starting Scheduler
+16 апр. 2026 02:38:55,689  INFO SystemLogger - Change current time snapshots to 2026-04-16T02:38:55.689709300, 2026-04-15T23:38:55.689709300Z
+16 апр. 2026 02:38:55,697  INFO SystemLogger - ChangeCurrentDate started: from 2026-04-15 to 2026-04-16
+16 апр. 2026 02:38:55,832  INFO SystemLogger - ChangeCurrentDate finished
+16 апр. 2026 02:38:56,049  INFO StartLogger - Executing onStarted action finished, 4054ms
+16 апр. 2026 02:38:56,051  INFO SystemLogger - Binding ExternalHTTPServer
+16 апр. 2026 02:38:56,094  INFO SystemLogger - Binding WebSocketServer
+16 апр. 2026 02:38:56,106  INFO StartLogger - Reading modules hash
+16 апр. 2026 02:38:56,106  INFO StartLogger - Prereading caches for properties
+16 апр. 2026 02:38:56,107  INFO StartLogger - Prereading caches for properties finished, 0ms
+16 апр. 2026 02:38:56,117  INFO StartLogger - Comparing modulesHash: old 17f4180, new 17f4180
+16 апр. 2026 02:38:56,119  INFO StartLogger - Synchronizing navigator element parents started
+16 апр. 2026 02:38:56,119  INFO StartLogger - Synchronizing navigator element parents finished, 0ms
+16 апр. 2026 02:38:56,122  INFO StartLogger - Writing modulesHash 17f4180 started
+16 апр. 2026 02:38:56,153  INFO StartLogger - Writing modulesHash 17f4180 finished, 31ms
+16 апр. 2026 02:38:56,156  INFO StartLogger - Cleaning obsolete caches started
+16 апр. 2026 02:38:56,164  INFO StartLogger - Cleaning obsolete caches finished, 8ms
+16 апр. 2026 02:38:56,165  INFO StartLogger - Executing onFinallyStarted started
+16 апр. 2026 02:38:56,212  INFO StartLogger - Executing onFinallyStarted finished, 47ms
+16 апр. 2026 02:38:56,213  INFO StartLogger - Logics instance has successfully started
+16 апр. 2026 02:38:56,213  INFO StartLogger - Desktop Client is available at:
+16 апр. 2026 02:38:56,214  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.1.jnlp
+16 апр. 2026 02:38:56,214  INFO StartLogger - Installer for Windows (without auto update): https://download.lsfusion.org/exe/lsfusion-desktop-6.1-x64.exe
+16 апр. 2026 02:38:56,214  INFO StartLogger - Server has successfully started in 13533 ms
+16 апр. 2026 04:39:23,644  INFO StartLogger - Server is starting...
+16 апр. 2026 04:39:23,713  INFO StartLogger - Current version: 6.1 (365)
+16 апр. 2026 04:39:23,715  INFO StartLogger - Java version: 11
+16 апр. 2026 04:39:23,715  INFO StartLogger - Class path: C:\Users\user\OpenideProjects\lab4\out\production\lab2;C:\Users\user\Desktop\stud\ls\lsfusion-idea-plugin\lib\lsfusion-6.jar
+16 апр. 2026 04:39:23,730  INFO StartLogger - JVM arguments: [-Xmx1200m, -ea, -Dlsfusion.server.lightstart=true, -Dlsfusion.server.plugin.enabled=true, -javaagent:C:\Program Files\OpenIDE\OpenIDE 2025.3\lib\idea_rt.jar=6002, -Dfile.encoding=UTF-8]
+16 апр. 2026 04:39:24,617  INFO StartLogger - Logics instance is starting...
+16 апр. 2026 04:39:24,652  INFO StartLogger - Initializing BusinessLogics
+16 апр. 2026 04:39:24,684  INFO StartLogger - Creating modules
+16 апр. 2026 04:39:24,685  INFO StartLogger - Initializing string literals data
+16 апр. 2026 04:39:24,685  INFO StartLogger - Initializing localizer
+16 апр. 2026 04:39:25,322  INFO StartLogger - Initializing dependencies
+16 апр. 2026 04:39:25,455  INFO StartLogger - Initializing modules order
+16 апр. 2026 04:39:25,458  INFO StartLogger - Initializing metacodes and classes
+16 апр. 2026 04:39:25,935  INFO StartLogger - Initializing object class
+16 апр. 2026 04:39:25,939  INFO StartLogger - Initializing tables
+16 апр. 2026 04:39:26,010  INFO StartLogger - Initializing class tables
+16 апр. 2026 04:39:26,106  INFO StartLogger - Initializing full tables with one key
+16 апр. 2026 04:39:26,107  INFO StartLogger - Initializing main logic
+16 апр. 2026 04:39:26,120  INFO StartLogger - Initializing main logic for module : #1 of 16 System (actual: 1)
+16 апр. 2026 04:39:26,660  INFO StartLogger - Initializing main logic for module : #2 of 16 Time (actual: 2)
+16 апр. 2026 04:39:26,660  INFO StartLogger - Initializing main logic for module : #3 of 16 Employee (actual: 11)
+16 апр. 2026 04:39:26,711  INFO StartLogger - Initializing main logic for module : #4 of 16 Project (actual: 12)
+16 апр. 2026 04:39:27,022  INFO StartLogger - Initializing main logic for module : #5 of 16 Utils (actual: 3)
+16 апр. 2026 04:39:27,199  INFO StartLogger - Initializing main logic for module : #6 of 16 ExternalUsers (actual: 15)
+16 апр. 2026 04:39:27,199  INFO StartLogger - Initializing main logic for module : #7 of 16 Authentication (actual: 4)
+16 апр. 2026 04:39:27,199  INFO StartLogger - Initializing main logic for module : #8 of 16 Task (actual: 13)
+16 апр. 2026 04:39:27,237  INFO StartLogger - Initializing main logic for module : #9 of 16 TimeEntry (actual: 14)
+16 апр. 2026 04:39:27,344  INFO StartLogger - Initializing main logic for module : #10 of 16 Main (actual: 16)
+16 апр. 2026 04:39:27,536  INFO StartLogger - Initializing main logic for module : #11 of 16 Reflection (actual: 5)
+16 апр. 2026 04:39:27,720  INFO StartLogger - Initializing main logic for module : #12 of 16 SystemEvents (actual: 6)
+16 апр. 2026 04:39:27,985  INFO StartLogger - Initializing main logic for module : #13 of 16 Email (actual: 7)
+16 апр. 2026 04:39:28,074  INFO StartLogger - Initializing main logic for module : #14 of 16 Security (actual: 8)
+16 апр. 2026 04:39:28,225  INFO StartLogger - Initializing main logic for module : #15 of 16 Service (actual: 9)
+16 апр. 2026 04:39:28,454  INFO StartLogger - Initializing main logic for module : #16 of 16 Scheduler (actual: 10)
+16 апр. 2026 04:39:28,525  INFO StartLogger - Finalizing classes
+16 апр. 2026 04:39:28,527  INFO StartLogger - Finalizing groups
+16 апр. 2026 04:39:28,525  INFO StartLogger - Checking for duplicate elements
+16 апр. 2026 04:39:28,543  INFO StartLogger - Filling implicit cases
+16 апр. 2026 04:39:28,543  INFO StartLogger - Initializing class dialog forms
+16 апр. 2026 04:39:28,544  INFO StartLogger - Initializing abstract properties
+16 апр. 2026 04:39:28,544  INFO StartLogger - Finalizing abstract actions
+16 апр. 2026 04:39:28,647  INFO StartLogger - Checking abstract
+16 апр. 2026 04:39:28,648  INFO StartLogger - Looking for recursions in abstract actions
+16 апр. 2026 04:39:28,648  INFO StartLogger - Initializing class aggr props
+16 апр. 2026 04:39:28,647  INFO StartLogger - Initializing fields for data and materialized properties
+16 апр. 2026 04:39:28,702  INFO StartLogger - Setting up property policy
+16 апр. 2026 04:39:28,702  INFO StartLogger - Setting up drill-down
+16 апр. 2026 04:39:28,704  INFO StartLogger - Finalizing navigator elements
+16 апр. 2026 04:39:28,714  INFO StartLogger - Initializing indices
+16 апр. 2026 04:39:28,714  INFO StartLogger - Finalizing tables
+16 апр. 2026 04:39:28,724  INFO StartLogger - Initializing reflection events
+16 апр. 2026 04:39:28,805  INFO StartLogger - Setting up action policy
+16 апр. 2026 04:39:30,377  INFO StartLogger - Setting user logging for properties
+16 апр. 2026 04:39:30,408  INFO StartLogger - Setting user materialized for properties
+16 апр. 2026 04:39:30,414  INFO StartLogger - Setting user not null constraints for properties
+16 апр. 2026 04:39:30,423  INFO StartLogger - Disabling input list
+16 апр. 2026 04:39:30,434  INFO StartLogger - Setting user select for properties
+16 апр. 2026 04:39:30,450  INFO StartLogger - Finalizing forms
+16 апр. 2026 04:39:30,450  INFO StartLogger - Initializing class data indexes
+16 апр. 2026 04:39:30,450  INFO StartLogger - Setting up loggables
+16 апр. 2026 04:39:30,497  INFO StartLogger - Finalizing properties
+16 апр. 2026 04:39:30,513  INFO StartLogger - Synchronizing DB
+16 апр. 2026 04:39:30,591  INFO StartLogger - Checking indexes
+16 апр. 2026 04:39:30,607  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+16 апр. 2026 04:39:30,676  INFO StartLogger - Creating tables
+16 апр. 2026 04:39:30,723  INFO StartLogger - Updating stats
+16 апр. 2026 04:39:30,756  INFO StartLogger - Adding indexes
+16 апр. 2026 04:39:30,757  INFO StartLogger - Packing tables
+16 апр. 2026 04:39:30,758  INFO StartLogger - Filling static objects ids
+16 апр. 2026 04:39:31,129  INFO StartLogger - Prereading form property events
+16 апр. 2026 04:39:31,578  INFO StartLogger - Initializing lazy properties
+16 апр. 2026 04:39:31,614  INFO StartLogger - Looking for recursions in abstract properties
+16 апр. 2026 04:39:31,614  INFO StartLogger - Reading global events / materialized properties links
+16 апр. 2026 04:39:32,693  INFO StartLogger - Building global events / materialized properties list
+16 апр. 2026 04:39:32,721  INFO StartLogger - Reading local events links
+16 апр. 2026 04:39:32,740  INFO StartLogger - Building local events list
+16 апр. 2026 04:39:32,763  INFO StartLogger - Writing static objects changes
+16 апр. 2026 04:39:32,780  INFO StartLogger - Adding static object with id 6871, sid ExternalUsers_ExternalUser, name Внешний пользователь, image <PQWERJUQMASPRETQT/><GFDTRGDFSAFADXZW/>ExternalUsers_ExternalUser<PQWERJUQMASPRETQT/>
+16 апр. 2026 04:39:33,395  INFO StartLogger - Migrating reflection properties and actions
+16 апр. 2026 04:39:33,429  INFO StartLogger - Recalculating materializations
+16 апр. 2026 04:39:33,434  INFO StartLogger - Updating materialization stats 1 of 2: _auto started
+16 апр. 2026 04:39:33,675  INFO StartLogger - Updating materialization stats 1 of 2: _auto finished, 241ms
+16 апр. 2026 04:39:33,677  INFO StartLogger - Updating materialization stats 2 of 2: _auto_ExternalUsers_ExternalUser started
+16 апр. 2026 04:39:33,952  INFO StartLogger - Updating materialization stats 2 of 2: _auto_ExternalUsers_ExternalUser finished, 275ms
+16 апр. 2026 04:39:34,090  INFO StartLogger - Initializing security manager
+16 апр. 2026 04:39:34,090  INFO StartLogger - Starting security manager
+16 апр. 2026 04:39:34,148  INFO StartLogger - Starting RMI manager
+16 апр. 2026 04:39:34,172  INFO StartLogger - Synchronizing icons
+16 апр. 2026 04:39:34,172  INFO StartLogger - Executing onInit action started
+16 апр. 2026 04:39:34,172  INFO StartLogger - Initializing actions' debugger
+16 апр. 2026 04:39:34,172  INFO StartLogger - Prereading auto icons
+16 апр. 2026 04:39:34,248  INFO StartLogger - Prereading auto icons finished, 0ms
+16 апр. 2026 04:39:34,386  INFO StartLogger - Executing onInit action finished, 215ms
+16 апр. 2026 04:39:34,387  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+16 апр. 2026 04:39:34,387  INFO StartLogger - Executing onStarted action started
+16 апр. 2026 04:39:34,399  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 13ms
+16 апр. 2026 04:39:39,194  INFO SystemLogger - Setting hostname: null
+16 апр. 2026 04:39:39,233  INFO StartLogger - Starting Scheduler
+16 апр. 2026 04:39:39,315  INFO SystemLogger - Change current time snapshots to 2026-04-16T04:39:39.315821200, 2026-04-16T01:39:39.315821200Z
+16 апр. 2026 04:39:39,606  INFO StartLogger - Executing onStarted action finished, 5219ms
+16 апр. 2026 04:39:39,608  INFO SystemLogger - Binding WebSocketServer
+16 апр. 2026 04:39:39,615  INFO SystemLogger - Binding ExternalHTTPServer
+16 апр. 2026 04:39:39,646  INFO StartLogger - Reading modules hash
+16 апр. 2026 04:39:39,646  INFO StartLogger - Prereading caches for properties
+16 апр. 2026 04:39:39,647  INFO StartLogger - Prereading caches for properties finished, 0ms
+16 апр. 2026 04:39:39,650  INFO StartLogger - Comparing modulesHash: old 17f4180, new 392b3b5e
+16 апр. 2026 04:39:39,651  INFO StartLogger - Synchronizing navigator element parents started
+16 апр. 2026 04:39:39,652  INFO StartLogger - Synchronizing navigator element parents finished, 1ms
+16 апр. 2026 04:39:39,652  INFO StartLogger - Synchronizing tables started
+16 апр. 2026 04:39:40,838  INFO StartLogger - Synchronizing tables finished, 1186ms
+16 апр. 2026 04:39:40,840  INFO StartLogger - Writing modulesHash 392b3b5e started
+16 апр. 2026 04:39:40,871  INFO StartLogger - Writing modulesHash 392b3b5e finished, 31ms
+16 апр. 2026 04:39:40,872  INFO StartLogger - Cleaning obsolete caches started
+16 апр. 2026 04:39:40,881  INFO StartLogger - Cleaning obsolete caches finished, 9ms
+16 апр. 2026 04:39:40,881  INFO StartLogger - Executing onFinallyStarted started
+16 апр. 2026 04:39:40,929  INFO StartLogger - Executing onFinallyStarted finished, 48ms
+16 апр. 2026 04:39:40,929  INFO StartLogger - Logics instance has successfully started
+16 апр. 2026 04:39:40,930  INFO StartLogger - Desktop Client is available at:
+16 апр. 2026 04:39:40,930  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.1.jnlp
+16 апр. 2026 04:39:40,930  INFO StartLogger - Installer for Windows (without auto update): https://download.lsfusion.org/exe/lsfusion-desktop-6.1-x64.exe
+16 апр. 2026 04:39:40,930  INFO StartLogger - Server has successfully started in 17714 ms
+16 апр. 2026 04:48:24,264  INFO StartLogger - Server is starting...
+16 апр. 2026 04:48:24,330  INFO StartLogger - Current version: 6.1 (365)
+16 апр. 2026 04:48:24,331  INFO StartLogger - Java version: 11
+16 апр. 2026 04:48:24,331  INFO StartLogger - Class path: C:\Users\user\OpenideProjects\lab4\out\production\lab2;C:\Users\user\Desktop\stud\ls\lsfusion-idea-plugin\lib\lsfusion-6.jar
+16 апр. 2026 04:48:24,348  INFO StartLogger - JVM arguments: [-Xmx1200m, -ea, -Dlsfusion.server.lightstart=true, -Dlsfusion.server.plugin.enabled=true, -javaagent:C:\Program Files\OpenIDE\OpenIDE 2025.3\lib\idea_rt.jar=10138, -Dfile.encoding=UTF-8]
+16 апр. 2026 04:48:25,210  INFO StartLogger - Logics instance is starting...
+16 апр. 2026 04:48:25,241  INFO StartLogger - Initializing BusinessLogics
+16 апр. 2026 04:48:25,271  INFO StartLogger - Initializing localizer
+16 апр. 2026 04:48:25,271  INFO StartLogger - Initializing string literals data
+16 апр. 2026 04:48:25,271  INFO StartLogger - Creating modules
+16 апр. 2026 04:48:25,783  INFO StartLogger - Initializing dependencies
+16 апр. 2026 04:48:25,914  INFO StartLogger - Initializing modules order
+16 апр. 2026 04:48:25,915  INFO StartLogger - Initializing metacodes and classes
+16 апр. 2026 04:48:26,365  INFO StartLogger - Initializing object class
+16 апр. 2026 04:48:26,370  INFO StartLogger - Initializing tables
+16 апр. 2026 04:48:26,429  INFO StartLogger - Initializing class tables
+16 апр. 2026 04:48:26,530  INFO StartLogger - Initializing full tables with one key
+16 апр. 2026 04:48:26,531  INFO StartLogger - Initializing main logic
+16 апр. 2026 04:48:26,546  INFO StartLogger - Initializing main logic for module : #1 of 16 System (actual: 1)
+16 апр. 2026 04:48:27,081  INFO StartLogger - Initializing main logic for module : #3 of 16 Time (actual: 2)
+16 апр. 2026 04:48:27,081  INFO StartLogger - Initializing main logic for module : #2 of 16 Employee (actual: 11)
+16 апр. 2026 04:48:27,132  INFO StartLogger - Initializing main logic for module : #4 of 16 Project (actual: 12)
+16 апр. 2026 04:48:27,503  INFO StartLogger - Initializing main logic for module : #5 of 16 Utils (actual: 3)
+16 апр. 2026 04:48:27,667  INFO StartLogger - Initializing main logic for module : #6 of 16 Authentication (actual: 4)
+16 апр. 2026 04:48:27,667  INFO StartLogger - Initializing main logic for module : #8 of 16 Task (actual: 13)
+16 апр. 2026 04:48:27,667  INFO StartLogger - Initializing main logic for module : #7 of 16 ExternalUsers (actual: 15)
+16 апр. 2026 04:48:27,718  INFO StartLogger - Initializing main logic for module : #9 of 16 TimeEntry (actual: 14)
+16 апр. 2026 04:48:27,791  INFO StartLogger - Initializing main logic for module : #10 of 16 Main (actual: 16)
+16 апр. 2026 04:48:27,939  INFO StartLogger - Initializing main logic for module : #11 of 16 Reflection (actual: 5)
+16 апр. 2026 04:48:28,115  INFO StartLogger - Initializing main logic for module : #12 of 16 SystemEvents (actual: 6)
+16 апр. 2026 04:48:28,320  INFO StartLogger - Initializing main logic for module : #13 of 16 Email (actual: 7)
+16 апр. 2026 04:48:28,402  INFO StartLogger - Initializing main logic for module : #14 of 16 Security (actual: 8)
+16 апр. 2026 04:48:28,556  INFO StartLogger - Initializing main logic for module : #15 of 16 Service (actual: 9)
+16 апр. 2026 04:48:28,753  INFO StartLogger - Initializing main logic for module : #16 of 16 Scheduler (actual: 10)
+16 апр. 2026 04:48:28,833  INFO StartLogger - Finalizing classes
+16 апр. 2026 04:48:28,833  INFO StartLogger - Checking for duplicate elements
+16 апр. 2026 04:48:28,833  INFO StartLogger - Finalizing groups
+16 апр. 2026 04:48:28,850  INFO StartLogger - Initializing class dialog forms
+16 апр. 2026 04:48:28,850  INFO StartLogger - Filling implicit cases
+16 апр. 2026 04:48:28,851  INFO StartLogger - Finalizing abstract actions
+16 апр. 2026 04:48:28,851  INFO StartLogger - Initializing abstract properties
+16 апр. 2026 04:48:28,912  INFO StartLogger - Checking abstract
+16 апр. 2026 04:48:28,912  INFO StartLogger - Initializing fields for data and materialized properties
+16 апр. 2026 04:48:28,912  INFO StartLogger - Initializing class aggr props
+16 апр. 2026 04:48:28,912  INFO StartLogger - Looking for recursions in abstract actions
+16 апр. 2026 04:48:28,951  INFO StartLogger - Setting up property policy
+16 апр. 2026 04:48:28,951  INFO StartLogger - Setting up drill-down
+16 апр. 2026 04:48:28,952  INFO StartLogger - Finalizing navigator elements
+16 апр. 2026 04:48:28,964  INFO StartLogger - Initializing indices
+16 апр. 2026 04:48:28,964  INFO StartLogger - Finalizing tables
+16 апр. 2026 04:48:28,977  INFO StartLogger - Initializing reflection events
+16 апр. 2026 04:48:29,056  INFO StartLogger - Setting up action policy
+16 апр. 2026 04:48:30,380  INFO StartLogger - Setting user logging for properties
+16 апр. 2026 04:48:30,404  INFO StartLogger - Setting user materialized for properties
+16 апр. 2026 04:48:30,408  INFO StartLogger - Setting user not null constraints for properties
+16 апр. 2026 04:48:30,416  INFO StartLogger - Disabling input list
+16 апр. 2026 04:48:30,424  INFO StartLogger - Setting user select for properties
+16 апр. 2026 04:48:30,436  INFO StartLogger - Finalizing forms
+16 апр. 2026 04:48:30,436  INFO StartLogger - Setting up loggables
+16 апр. 2026 04:48:30,436  INFO StartLogger - Initializing class data indexes
+16 апр. 2026 04:48:30,459  INFO StartLogger - Finalizing properties
+16 апр. 2026 04:48:30,485  INFO StartLogger - Synchronizing DB
+16 апр. 2026 04:48:30,538  INFO StartLogger - Checking indexes
+16 апр. 2026 04:48:30,548  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+16 апр. 2026 04:48:30,587  INFO StartLogger - Creating tables
+16 апр. 2026 04:48:30,595  INFO StartLogger - Updating stats
+16 апр. 2026 04:48:30,630  INFO StartLogger - Adding indexes
+16 апр. 2026 04:48:30,630  INFO StartLogger - Packing tables
+16 апр. 2026 04:48:30,630  INFO StartLogger - Filling static objects ids
+16 апр. 2026 04:48:30,844  INFO StartLogger - Prereading form property events
+16 апр. 2026 04:48:31,214  INFO StartLogger - Initializing lazy properties
+16 апр. 2026 04:48:31,240  INFO StartLogger - Reading global events / materialized properties links
+16 апр. 2026 04:48:31,240  INFO StartLogger - Looking for recursions in abstract properties
+16 апр. 2026 04:48:32,146  INFO StartLogger - Building global events / materialized properties list
+16 апр. 2026 04:48:32,173  INFO StartLogger - Reading local events links
+16 апр. 2026 04:48:32,189  INFO StartLogger - Building local events list
+16 апр. 2026 04:48:32,210  INFO StartLogger - Writing static objects changes
+16 апр. 2026 04:48:32,647  INFO StartLogger - Migrating reflection properties and actions
+16 апр. 2026 04:48:32,688  INFO StartLogger - Recalculating materializations
+16 апр. 2026 04:48:32,849  INFO StartLogger - Initializing security manager
+16 апр. 2026 04:48:32,850  INFO StartLogger - Starting security manager
+16 апр. 2026 04:48:32,916  INFO StartLogger - Starting RMI manager
+16 апр. 2026 04:48:32,936  INFO StartLogger - Synchronizing icons
+16 апр. 2026 04:48:32,936  INFO StartLogger - Initializing actions' debugger
+16 апр. 2026 04:48:32,936  INFO StartLogger - Executing onInit action started
+16 апр. 2026 04:48:32,937  INFO StartLogger - Prereading auto icons
+16 апр. 2026 04:48:32,992  INFO StartLogger - Prereading auto icons finished, 0ms
+16 апр. 2026 04:48:33,180  INFO StartLogger - Executing onInit action finished, 244ms
+16 апр. 2026 04:48:33,181  INFO StartLogger - Executing onStarted action started
+16 апр. 2026 04:48:33,181  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+16 апр. 2026 04:48:33,191  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 10ms
+16 апр. 2026 04:48:36,777  INFO SystemLogger - Setting hostname: null
+16 апр. 2026 04:48:36,805  INFO StartLogger - Starting Scheduler
+16 апр. 2026 04:48:36,869  INFO SystemLogger - Change current time snapshots to 2026-04-16T04:48:36.869461, 2026-04-16T01:48:36.869461Z
+16 апр. 2026 04:48:37,129  INFO StartLogger - Executing onStarted action finished, 3948ms
+16 апр. 2026 04:48:37,131  INFO SystemLogger - Binding WebSocketServer
+16 апр. 2026 04:48:37,140  INFO SystemLogger - Binding ExternalHTTPServer
+16 апр. 2026 04:48:37,173  INFO StartLogger - Reading modules hash
+16 апр. 2026 04:48:37,173  INFO StartLogger - Prereading caches for properties
+16 апр. 2026 04:48:37,174  INFO StartLogger - Prereading caches for properties finished, 1ms
+16 апр. 2026 04:48:37,179  INFO StartLogger - Comparing modulesHash: old 392b3b5e, new a3eba755
+16 апр. 2026 04:48:37,181  INFO StartLogger - Synchronizing navigator element parents started
+16 апр. 2026 04:48:37,182  INFO StartLogger - Synchronizing navigator element parents finished, 1ms
+16 апр. 2026 04:48:37,182  INFO StartLogger - Synchronizing tables started
+16 апр. 2026 04:48:37,656  INFO StartLogger - Synchronizing tables finished, 474ms
+16 апр. 2026 04:48:37,657  INFO StartLogger - Writing modulesHash a3eba755 started
+16 апр. 2026 04:48:37,679  INFO StartLogger - Writing modulesHash a3eba755 finished, 22ms
+16 апр. 2026 04:48:37,687  INFO StartLogger - Cleaning obsolete caches started
+16 апр. 2026 04:48:37,692  INFO StartLogger - Cleaning obsolete caches finished, 5ms
+16 апр. 2026 04:48:37,692  INFO StartLogger - Executing onFinallyStarted started
+16 апр. 2026 04:48:37,721  INFO StartLogger - Executing onFinallyStarted finished, 29ms
+16 апр. 2026 04:48:37,721  INFO StartLogger - Logics instance has successfully started
+16 апр. 2026 04:48:37,722  INFO StartLogger - Desktop Client is available at:
+16 апр. 2026 04:48:37,722  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.1.jnlp
+16 апр. 2026 04:48:37,722  INFO StartLogger - Installer for Windows (without auto update): https://download.lsfusion.org/exe/lsfusion-desktop-6.1-x64.exe
+16 апр. 2026 04:48:37,722  INFO StartLogger - Server has successfully started in 13832 ms
+16 апр. 2026 05:18:36,882  INFO SystemLogger - Change current time snapshots to 2026-04-16T05:18:36.882081800, 2026-04-16T02:18:36.882081800Z
+16 апр. 2026 05:48:36,922  INFO SystemLogger - Change current time snapshots to 2026-04-16T05:48:36.922278100, 2026-04-16T02:48:36.922278100Z
+16 апр. 2026 05:51:10,704  INFO StartLogger - Server is starting...
+16 апр. 2026 05:51:10,772  INFO StartLogger - Current version: 6.1 (365)
+16 апр. 2026 05:51:10,774  INFO StartLogger - Java version: 11
+16 апр. 2026 05:51:10,774  INFO StartLogger - Class path: C:\Users\user\OpenideProjects\lab4\out\production\lab2;C:\Users\user\Desktop\stud\ls\lsfusion-idea-plugin\lib\lsfusion-6.jar
+16 апр. 2026 05:51:10,789  INFO StartLogger - JVM arguments: [-Xmx1200m, -ea, -Dlsfusion.server.lightstart=true, -Dlsfusion.server.plugin.enabled=true, -javaagent:C:\Program Files\OpenIDE\OpenIDE 2025.3\lib\idea_rt.jar=33283, -Dfile.encoding=UTF-8]
+16 апр. 2026 05:51:11,671  INFO StartLogger - Logics instance is starting...
+16 апр. 2026 05:51:11,705  INFO StartLogger - Initializing BusinessLogics
+16 апр. 2026 05:51:11,739  INFO StartLogger - Initializing string literals data
+16 апр. 2026 05:51:11,739  INFO StartLogger - Creating modules
+16 апр. 2026 05:51:11,739  INFO StartLogger - Initializing localizer
+16 апр. 2026 05:51:12,287  INFO StartLogger - Initializing dependencies
+16 апр. 2026 05:51:12,416  INFO StartLogger - Initializing modules order
+16 апр. 2026 05:51:12,418  INFO StartLogger - Initializing metacodes and classes
+16 апр. 2026 05:51:12,909  INFO StartLogger - Initializing object class
+16 апр. 2026 05:51:12,915  INFO StartLogger - Initializing tables
+16 апр. 2026 05:51:12,973  INFO StartLogger - Initializing class tables
+16 апр. 2026 05:51:13,089  INFO StartLogger - Initializing full tables with one key
+16 апр. 2026 05:51:13,090  INFO StartLogger - Initializing main logic
+16 апр. 2026 05:51:13,102  INFO StartLogger - Initializing main logic for module : #1 of 16 System (actual: 1)
+16 апр. 2026 05:51:13,694  INFO StartLogger - Initializing main logic for module : #3 of 16 Time (actual: 2)
+16 апр. 2026 05:51:13,694  INFO StartLogger - Initializing main logic for module : #2 of 16 Employee (actual: 11)
+16 апр. 2026 05:51:13,748  INFO StartLogger - Initializing main logic for module : #4 of 16 Project (actual: 12)
+16 апр. 2026 05:51:14,182  INFO StartLogger - Initializing main logic for module : #5 of 16 Utils (actual: 3)
+16 апр. 2026 05:51:14,346  INFO StartLogger - Initializing main logic for module : #6 of 16 Task (actual: 13)
+16 апр. 2026 05:51:14,346  INFO StartLogger - Initializing main logic for module : #8 of 16 ExternalUsers (actual: 15)
+16 апр. 2026 05:51:14,346  INFO StartLogger - Initializing main logic for module : #7 of 16 Authentication (actual: 4)
+16 апр. 2026 05:51:14,395  INFO StartLogger - Initializing main logic for module : #9 of 16 TimeEntry (actual: 14)
+16 апр. 2026 05:51:14,476  INFO StartLogger - Initializing main logic for module : #10 of 16 Main (actual: 16)
+16 апр. 2026 05:51:14,622  INFO StartLogger - Initializing main logic for module : #11 of 16 Reflection (actual: 5)
+16 апр. 2026 05:51:14,810  INFO StartLogger - Initializing main logic for module : #12 of 16 SystemEvents (actual: 6)
+16 апр. 2026 05:51:15,040  INFO StartLogger - Initializing main logic for module : #13 of 16 Email (actual: 7)
+16 апр. 2026 05:51:15,134  INFO StartLogger - Initializing main logic for module : #14 of 16 Security (actual: 8)
+16 апр. 2026 05:51:15,324  INFO StartLogger - Initializing main logic for module : #15 of 16 Service (actual: 9)
+16 апр. 2026 05:51:15,571  INFO StartLogger - Initializing main logic for module : #16 of 16 Scheduler (actual: 10)
+16 апр. 2026 05:51:15,631  INFO StartLogger - Finalizing classes
+16 апр. 2026 05:51:15,631  INFO StartLogger - Finalizing groups
+16 апр. 2026 05:51:15,631  INFO StartLogger - Checking for duplicate elements
+16 апр. 2026 05:51:15,647  INFO StartLogger - Initializing class dialog forms
+16 апр. 2026 05:51:15,647  INFO StartLogger - Filling implicit cases
+16 апр. 2026 05:51:15,648  INFO StartLogger - Initializing abstract properties
+16 апр. 2026 05:51:15,648  INFO StartLogger - Finalizing abstract actions
+16 апр. 2026 05:51:15,742  INFO StartLogger - Checking abstract
+16 апр. 2026 05:51:15,743  INFO StartLogger - Initializing fields for data and materialized properties
+16 апр. 2026 05:51:15,743  INFO StartLogger - Initializing class aggr props
+16 апр. 2026 05:51:15,743  INFO StartLogger - Looking for recursions in abstract actions
+16 апр. 2026 05:51:15,789  INFO StartLogger - Setting up property policy
+16 апр. 2026 05:51:15,793  INFO StartLogger - Setting up drill-down
+16 апр. 2026 05:51:15,799  INFO StartLogger - Finalizing navigator elements
+16 апр. 2026 05:51:15,818  INFO StartLogger - Initializing indices
+16 апр. 2026 05:51:15,818  INFO StartLogger - Finalizing tables
+16 апр. 2026 05:51:15,875  INFO StartLogger - Initializing reflection events
+16 апр. 2026 05:51:15,936  INFO StartLogger - Setting up action policy
+16 апр. 2026 05:51:17,857  INFO StartLogger - Setting user logging for properties
+16 апр. 2026 05:51:17,882  INFO StartLogger - Setting user materialized for properties
+16 апр. 2026 05:51:17,887  INFO StartLogger - Setting user not null constraints for properties
+16 апр. 2026 05:51:17,896  INFO StartLogger - Disabling input list
+16 апр. 2026 05:51:17,907  INFO StartLogger - Setting user select for properties
+16 апр. 2026 05:51:17,921  INFO StartLogger - Finalizing forms
+16 апр. 2026 05:51:17,921  INFO StartLogger - Initializing class data indexes
+16 апр. 2026 05:51:17,921  INFO StartLogger - Setting up loggables
+16 апр. 2026 05:51:17,946  INFO StartLogger - Finalizing properties
+16 апр. 2026 05:51:17,959  INFO StartLogger - Synchronizing DB
+16 апр. 2026 05:51:18,063  INFO StartLogger - Checking indexes
+16 апр. 2026 05:51:18,101  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+16 апр. 2026 05:51:18,168  INFO StartLogger - Creating tables
+16 апр. 2026 05:51:18,190  INFO StartLogger - Updating stats
+16 апр. 2026 05:51:18,237  INFO StartLogger - Adding indexes
+16 апр. 2026 05:51:18,238  INFO StartLogger - Packing tables
+16 апр. 2026 05:51:18,238  INFO StartLogger - Filling static objects ids
+16 апр. 2026 05:51:18,537  INFO StartLogger - Prereading form property events
+16 апр. 2026 05:51:19,041  INFO StartLogger - Initializing lazy properties
+16 апр. 2026 05:51:19,071  INFO StartLogger - Reading global events / materialized properties links
+16 апр. 2026 05:51:19,071  INFO StartLogger - Looking for recursions in abstract properties
+16 апр. 2026 05:51:20,058  INFO StartLogger - Building global events / materialized properties list
+16 апр. 2026 05:51:20,088  INFO StartLogger - Reading local events links
+16 апр. 2026 05:51:20,102  INFO StartLogger - Building local events list
+16 апр. 2026 05:51:20,127  INFO StartLogger - Writing static objects changes
+16 апр. 2026 05:51:20,643  INFO StartLogger - Migrating reflection properties and actions
+16 апр. 2026 05:51:20,689  INFO StartLogger - Recalculating materializations
+16 апр. 2026 05:51:20,969  INFO StartLogger - Initializing security manager
+16 апр. 2026 05:51:20,969  INFO StartLogger - Starting security manager
+16 апр. 2026 05:51:21,069  INFO StartLogger - Starting RMI manager
+16 апр. 2026 05:51:21,100  INFO StartLogger - Initializing actions' debugger
+16 апр. 2026 05:51:21,100  INFO StartLogger - Executing onInit action started
+16 апр. 2026 05:51:21,101  INFO StartLogger - Synchronizing icons
+16 апр. 2026 05:51:21,102  INFO StartLogger - Prereading auto icons
+16 апр. 2026 05:51:21,200  INFO StartLogger - Prereading auto icons finished, 1ms
+16 апр. 2026 05:51:21,451  INFO StartLogger - Executing onInit action finished, 351ms
+16 апр. 2026 05:51:21,452  INFO StartLogger - Executing onStarted action started
+16 апр. 2026 05:51:21,452  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+16 апр. 2026 05:51:21,492  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 40ms
+16 апр. 2026 05:51:25,258  INFO SystemLogger - Setting hostname: null
+16 апр. 2026 05:51:25,286  INFO StartLogger - Starting Scheduler
+16 апр. 2026 05:51:25,356  INFO SystemLogger - Change current time snapshots to 2026-04-16T05:51:25.356311400, 2026-04-16T02:51:25.356311400Z
+16 апр. 2026 05:51:25,637  INFO StartLogger - Executing onStarted action finished, 4185ms
+16 апр. 2026 05:51:25,638  INFO SystemLogger - Binding WebSocketServer
+16 апр. 2026 05:51:25,646  INFO SystemLogger - Binding ExternalHTTPServer
+16 апр. 2026 05:51:25,682  INFO StartLogger - Prereading caches for properties
+16 апр. 2026 05:51:25,683  INFO StartLogger - Reading modules hash
+16 апр. 2026 05:51:25,683  INFO StartLogger - Prereading caches for properties finished, 0ms
+16 апр. 2026 05:51:25,688  INFO StartLogger - Comparing modulesHash: old a3eba755, new 9d40fce5
+16 апр. 2026 05:51:25,690  INFO StartLogger - Synchronizing navigator element parents started
+16 апр. 2026 05:51:25,690  INFO StartLogger - Synchronizing tables started
+16 апр. 2026 05:51:25,690  INFO StartLogger - Synchronizing navigator element parents finished, 0ms
+16 апр. 2026 05:51:26,252  INFO StartLogger - Synchronizing tables finished, 562ms
+16 апр. 2026 05:51:26,254  INFO StartLogger - Writing modulesHash 9d40fce5 started
+16 апр. 2026 05:51:26,290  INFO StartLogger - Writing modulesHash 9d40fce5 finished, 36ms
+16 апр. 2026 05:51:26,291  INFO StartLogger - Cleaning obsolete caches started
+16 апр. 2026 05:51:26,299  INFO StartLogger - Cleaning obsolete caches finished, 8ms
+16 апр. 2026 05:51:26,300  INFO StartLogger - Executing onFinallyStarted started
+16 апр. 2026 05:51:26,344  INFO StartLogger - Executing onFinallyStarted finished, 44ms
+16 апр. 2026 05:51:26,344  INFO StartLogger - Logics instance has successfully started
+16 апр. 2026 05:51:26,345  INFO StartLogger - Desktop Client is available at:
+16 апр. 2026 05:51:26,345  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.1.jnlp
+16 апр. 2026 05:51:26,345  INFO StartLogger - Installer for Windows (without auto update): https://download.lsfusion.org/exe/lsfusion-desktop-6.1-x64.exe
+16 апр. 2026 05:51:26,345  INFO StartLogger - Server has successfully started in 15960 ms

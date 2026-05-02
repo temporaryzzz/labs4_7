@@ -1,0 +1,3 @@
+MODULE Main;
+REQUIRE Utils, Employee, Project, Task, TimeEntry, Analytics;
+

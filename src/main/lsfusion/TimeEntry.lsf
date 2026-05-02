@@ -1,0 +1,153 @@
+MODULE TimeEntry;
+REQUIRE Employee, Task;
+
+CLASS TimeEntryType{
+    design 'Проектирование',
+    develop 'Разработка',
+    test 'Тестирование'
+}
+
+
+CLASS TimeEntry 'Запись времени';
+employee = DATA Employee (TimeEntry) NONULL DELETE;
+fullNameEmployee 'Сотрудник' (TimeEntry t) = fullName(employee(t)) IN id;
+
+task = DATA Task (TimeEntry) NONULL DELETE AUTOSET;
+nameTask 'Задача' (TimeEntry t) = name(task(t)) IN id;
+
+project 'Проект' (TimeEntry t) = project(task(t));
+nameProject 'Проект' (TimeEntry t) = name(project(t));
+
+
+timeEntryType = DATA TimeEntryType (TimeEntry) NONULL;
+nameTimeEntryType 'Тип' (TimeEntry t) = caption(timeEntryType(t));
+
+date 'Дата' = DATA DATE (TimeEntry);
+value 'Кол-во часов' = DATA NUMERIC[4,2] (TimeEntry);
+comment 'Комментарий' = DATA STRING[50] (TimeEntry); 
+
+CONSTRAINT value(TimeEntry t) > 24.0
+    MESSAGE 'Кол-во часов в записи не должно быть больше 24!';
+
+FORM timeEntry 'Запись времени'
+    OBJECTS t = TimeEntry PANEL  
+    PROPERTIES (t) nameTask, fullNameEmployee, nameTimeEntryType, date, value, comment
+    
+    EDIT TimeEntry OBJECT t
+;
+
+
+EXTEND FORM task
+    OBJECTS te = TimeEntry
+    PROPERTIES (te) READONLY date, fullNameEmployee, nameTimeEntryType, value, comment
+    PROPERTIES (te) NEWSESSION NEW, EDIT, DELETE 
+    ORDERS date(te)
+    FILTERS task(te) == t;
+
+sumValue 'Кол-во часов' = GROUP SUM value(TimeEntry t) BY task(t);
+
+EXTEND FORM tasks
+    PROPERTIES (t) READONLY sumValue
+;
+
+sumValue 'Кол-во часов' = GROUP SUM value(TimeEntry t) BY project(task(t));
+
+
+EXTEND FORM projects
+    PROPERTIES (p) READONLY sumValue
+;
+
+sumValueCurrentDate 'Кол-во часов (за сегодня)' = GROUP SUM value(TimeEntry t)  IF date(t) = currentDate() 
+    BY employee(t);
+
+EXTEND FORM employees
+    PROPERTIES (e) READONLY sumValueCurrentDate
+;
+
+CONSTRAINT DROPPED(Task t IS Task) AND [GROUP MIN TimeEntry te IF NOT task(te) BY PREV(task(te))](t)
+    MESSAGE 'Запрещено удалять задачи с указанными трудозатратами';
+
+WHEN LOCAL SETCHANGED(employee(TimeEntry t)) AND employee(task(t)) != employee(t) DO
+    MESSAGE 'Сотрудник в Записи времени не совпадает с исполнителем задачи' NOWAIT ;
+
+
+
+
+filterDateFrom 'Дата с' = DATA LOCAL DATE();
+filterDateTo 'Дата по' = DATA LOCAL DATE();
+
+filterProject = DATA LOCAL Project();
+nameFilterProject 'Проект' = name(filterProject());
+
+filterEmployee = DATA LOCAL Employee();
+fullNameFilterEmployee 'Сотрудник' = fullName(filterEmployee());
+
+FORM timeEntries 'Трудозатраты'
+    PROPERTIES() filterDateFrom, filterDateTo, nameFilterProject, fullNameFilterEmployee
+    OBJECTS te = TimeEntry
+    PROPERTIES (te) READONLY date, fullNameEmployee, nameProject, nameTask, nameTimeEntryType, value
+    ORDERS date(te)
+    FILTERS date(te) >= filterDateFrom() OR NOT filterDateFrom(),
+        date(te) <= filterDateTo() OR NOT filterDateTo(),
+        project(te) == filterProject() OR NOT filterProject(),
+        employee(te) == filterEmployee() OR NOT filterEmployee()
+    
+    EVENTS ON INIT{
+        filterDateFrom() <- firstDayOfMonth(currentDate());
+    }
+    
+;
+
+DESIGN timeEntries{
+    NEW filters{
+        caption = 'Фильтры';
+        horizontal = TRUE;
+        MOVE PROPERTY (filterDateFrom());
+        MOVE PROPERTY (filterDateTo());
+        MOVE PROPERTY (nameFilterProject());
+        MOVE PROPERTY (fullNameFilterEmployee());
+        
+    }
+    MOVE BOX(te){
+        fill = 1;
+    }
+    MOVE TOOLBARBOX ;
+}
+
+NAVIGATOR {
+    managment {
+        NEW timeEntries;
+    }
+}
+
+exportToExcel(STRING projectName, DATE from, DATE to){
+    LOCAL f = FILE();
+    
+    EXPORT XLS HEADER FROM 'Задача' =  nameTask(TimeEntry te), 'Проект' = nameProject(te), 'Сотрудник' = fullNameEmployee(te), 
+    'Тип трудозатрат' = nameTimeEntryType(te), 'Дата' = date(te), 'Затрачено' = value(te), 'Комментарий'= comment(te)
+        WHERE nameProject(te) = projectName AND date(te) >= from AND date(te) <= to;
+    
+    open(exportFile(), projectName + '_' + toChar(from,'YYYYMMDD')+'_'+toChar(to,'YYYYMMDD') + '.xlsx');
+}
+filterProjectExport 'Проект' = DATA LOCAL Project();
+nameFilterProject(Project p) = name(filterProjectExport());
+filterFrom 'Начало' = DATA LOCAL DATE();
+filterTo 'Конец' = DATA LOCAL DATE();
+FORM filters
+    PROPERTIES () nameFilterProject, filterFrom, filterTo;
+
+exportToExcelDialog 'Экспорт в Эксель' () {
+    DIALOG filters DO {
+        exportToExcel(nameFilterProject(), filterFrom(), filterTo());
+    }
+}
+
+EXTEND FORM timeEntries
+PROPERTIES () exportToExcelDialog DRAW te TOOLBAR ;
+
+api_timeEntries(STRING projectName, DATE from, DATE to){
+    EXPORT JSON FROM task = nameTask(TimeEntry te), project = nameProject(te), employee = fullNameEmployee(te),
+        duration = value(te), date(te), comment(te)
+        WHERE nameProject = projectName AND date(te) >= from AND date(te) <= to;
+    
+} @@noauth @@api;

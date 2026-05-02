@@ -1,0 +1,142 @@
+MODULE ExternalUsers;
+REQUIRE Utils;
+CLASS ExternalUser 'Внешний пользователь';
+
+userName = DATA LOCAL STRING (ExternalUser);
+userRole = DATA LOCAL STRING (ExternalUser);
+address = DATA LOCAL STRING (ExternalUser);
+
+connectionString = DATA STRING ();
+
+user(STRING s) = GROUP MAX ExternalUser eu BY userName(eu);
+importUsers(){
+    EXTERNAL SQL connectionString() EXEC 'SELECT name, role, address FROM users' TO file;
+    LOCAL userName, userRole, address = STRING(INTEGER );
+    
+    IMPORT TABLE FROM file() TO userName = name, userRole = role, address = address;
+    
+    FOR userName(INTEGER i) DO {
+        IF NOT user(userName(i)) THEN {
+            NEW eu = ExternalUser{
+                userName(eu) <- userName(i);
+                userRole(eu) <- userRole(i);
+                address(eu) <- address(i);
+            }
+            
+        }
+    }
+    
+}
+FORM externalUsers
+    OBJECTS eu = ExternalUser
+    PROPERTIES (eu) userName, userRole, address
+    PROPERTIES () connectionString, importUsers
+    ;
+DESIGN externalUsers{
+    MOVE PROPERTY (connectionString()){
+        width = 400;
+    };
+    MOVE PROPERTY (importUsers());
+    MOVE BOX(eu);
+}
+NAVIGATOR {
+    NEW externalUsers;
+}
+
+received = DATA LOCAL TEXT();
+
+externalHTTPRequest(){
+    EXTERNAL HTTP POST 'https://httpbin.org/post?first=first_param' BODYURL 'second=$1&and_one_more=$2' PARAMS 'secondParam', 'oneMoreParam' TO exportFile;
+    fileToString(exportFile());
+    received() <- resultString();
+}
+
+FORM externalHTTPRequest
+    PROPERTIES () externalHTTPRequest, received
+    ;
+DESIGN externalHTTPRequest{
+    OBJECTS {
+        MOVE PROPERTY (externalHTTPRequest());
+        MOVE PROPERTY (received()){
+            captionVertical = TRUE;
+            height = 500;
+        }
+    }
+    
+}
+NAVIGATOR {
+    NEW externalHTTPRequest;
+}
+
+originalFile = DATA LOCAL FILE();
+originalFileText = DATA LOCAL TEXT();
+
+encodedFile = DATA LOCAL RAWFILE();
+encodedFileText = DATA LOCAL TEXT();
+
+decodedFile = DATA LOCAL FILE();
+decodedFileText = DATA LOCAL TEXT();
+
+encriptionKey = DATA LOCAL STRING();
+
+encodeFile INTERNAL 'EncodeFileAction' (FILE , STRING );
+decodeFile INTERNAL 'DecodeFileAction' (RAWFILE , STRING );
+
+
+encode(){
+    encodeFile(originalFile(), encriptionKey());
+}
+decode(){
+    decodeFile(encodedFile(), encriptionKey());
+    fileToString(decodedFile());
+    decodedFileText() <- resultString();
+}
+
+uploadFile(){
+    INPUT f = FILE DO {
+        originalFile()<- f;
+        fileToString(originalFile());
+        originalFileText() <- resultString();
+    }
+}
+
+downloadFile(){
+    WRITE CLIENT DIALOG decodedFile() TO 'decoded';
+    
+}
+FORM files
+    PROPERTIES () originalFileText, uploadFile, encriptionKey, encodedFileText, decodedFileText, downloadFile, encode, decode;
+DESIGN files{
+    NEW pane{
+        NEW originalFile{
+            caption = 'Оригин файл';
+            MOVE PROPERTY (uploadFile());
+            MOVE PROPERTY(originalFileText()){
+            captionVertical = TRUE;
+            width = 200;}
+        }
+        NEW encode{
+            caption = 'Кодирование ффайла';
+            MOVE PROPERTY (encriptionKey());
+            MOVE PROPERTY (encode());
+            MOVE PROPERTY (encodedFileText()){
+                captionVertical = TRUE;
+                width = 200;
+            }}
+        NEW decode{
+            caption = 'Декодирование ффайла';
+           
+            MOVE PROPERTY (decode());
+            MOVE PROPERTY (decodedFileText()){
+                 captionVertical = TRUE;
+                 width = 200;
+            }
+            MOVE PROPERTY (downloadFile());
+         
+        }
+        horizontal = TRUE;
+    }
+}
+NAVIGATOR {
+    NEW files;
+}

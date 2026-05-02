@@ -1,0 +1,45 @@
+MODULE Employee;
+CLASS Employee 'Сотрудник';
+
+firstName 'Имя' = DATA STRING[50] (Employee);
+lastName 'Фамилия' = DATA STRING[50] (Employee);
+middleName 'Отчество' = DATA STRING[50] (Employee);
+
+fullName 'Полное имя' (Employee e) = firstName(e) + ' ' + lastName(e) IN id;
+
+FORM employees 'Сотрудники'
+    OBJECTS e = Employee
+    PROPERTIES(e) READONLY lastName, firstName, middleName
+    PROPERTIES(e) NEWSESSION NEW, EDIT, DELETE
+    
+    LIST Employee OBJECT e
+    
+;    
+
+FORM employee 'Сотрудник'
+    OBJECTS e = Employee PANEL 
+    PROPERTIES (e) lastName, firstName, middleName
+    
+    EDIT Employee OBJECT e
+;
+
+importFromXlsx 'Импорт из Эксель' (){
+    NEWSESSION NESTED LOCAL {
+        LOCAL lName = STRING(INTEGER );
+        LOCAL fName = STRING(INTEGER );
+        LOCAL mName = STRING(INTEGER );
+        
+        INPUT f = EXCELFILE DO {
+            IMPORT XLS NOHEADER FROM f TO lName = A, fName = B, mName = C;
+            
+            FOR imported(INTEGER i) NEW e = Employee DO {
+                lastName(e) <- STRING[50](lName(i));
+                firstName(e) <- STRING[50](fName(i));
+                middleName(e) <- STRING[50](mName(i));
+            }
+            APPLY NESTED LOCAL ;
+        }
+    }
+}
+EXTEND FORM employees
+    PROPERTIES importFromXlsx() DRAW e TOOLBAR ;

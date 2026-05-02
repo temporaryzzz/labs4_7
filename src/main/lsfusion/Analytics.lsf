@@ -1,0 +1,61 @@
+MODULE Analytics;
+REQUIRE TimeEntry;
+
+countTasks 'Кол-во задач' (Status s) = GROUP SUM 1 BY status(Task t);
+countTasks 'Кол-во задач' (Project p, Status s) = GROUP SUM 1 BY project(Task t), status(t);
+openTasksByStatus 'Список задач по статусу' (Status s){
+    DIALOG tasks FILTERS status(t) == s;
+}
+
+countHours 'Кол-во часов' (Employee e, DATE d) = GROUP SUM value(TimeEntry t) BY employee(t), date(t);
+headerDate 'Заголовок даты' (DATE d) = toDateDDMMYYYY(d);
+FORM analytics 'Аналитика'
+    OBJECTS s = Status
+    PROPERTIES (s) ON CHANGE openTasksByStatus(s) name, countTasks
+    
+    OBJECTS ps2 = (p = Project, s2 = Status)
+    PROPERTIES name(p), name(s2)
+    
+    OBJECTS e = Employee, d = DATE
+    PROPERTIES (e) fullName
+    PROPERTIES countHours(e,d) COLUMNS(e) HEADER headerDate(d)
+    FILTERS iterate(d,DATE('01.02.2026'), DATE('31.03.2026'))
+    
+    OBJECTS  p2s3 = (p2 = Project, s3 = Status) PIVOT
+    PROPERTIES name(p2), name(s3), countTasks(p2,s3)
+    PIVOT p2s3 'Bar Chart' NOSETTINGS MAX
+    ROWS name(p2), name(s3) MEASURES countTasks(p2,s3)
+    FILTERS countTasks(p2,s3)
+    
+    OBJECTS e2d2 = (e2 = Employee, d2 = DATE) PIVOT
+    PROPERTIES fullName(e2), valDate = VALUE(e2), countHours(e2,d2)
+    PIVOT e2d2 'Line Chart' NOSETTINGS MAX
+    ROWS valDate COLUMNS fullName(e) MEASURES countHours(e2, d2)
+    FILTERS countHours(e2,d2)
+    ;
+DESIGN analytics{
+    NEW main{
+        fill=1;
+        NEW first{
+            horizontal = TRUE;
+            fill = 1;
+            MOVE BOX(s);
+            MOVE BOX(ps2);
+            MOVE BOX(e);
+        }
+        NEW second{
+            horizontal = TRUE;
+            fill = 2;
+            MOVE BOX(p2s3);
+            MOVE BOX(e2d2);
+        }
+    }
+    MOVE TOOLBARBOX;
+    
+}
+
+NAVIGATOR {
+    managment{
+        NEW analytics;
+    }
+}
